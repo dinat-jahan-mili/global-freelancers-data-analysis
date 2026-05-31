@@ -80,5 +80,5 @@ Statistical test (**KS Test**) confirmed that imputation preserved data distribu
 - Create an interactive dashboard (Streamlit or Power BI) for real-time insights
 
 ## Author
-Your Name  
+Dinat Jahan Mili Tasnim  
 [LinkedIn](https://www.linkedin.com/in/dinat-jahan-mili-tasnim/) | [GitHub](https://github.com/dinat-jahan-mili)
